@@ -41,6 +41,6 @@ Campus Concert는 사용자가 대학로 연극 정보를 검색하고 예매할
 
 ## 레포 링크
 
-- [Frontend](https://github.com/yeon105/CC_FE)
-- [Backend](https://github.com/yeon105/CC_BE)
-- [Frontend Admin](https://github.com/yeon105/CC_FE-Admin)
+- [Frontend Repo](https://github.com/yeon105/CC_FE)
+- [Backend Repo](https://github.com/yeon105/CC_BE)
+- [Frontend Admin Repo](https://github.com/yeon105/CC_FE-Admin)
