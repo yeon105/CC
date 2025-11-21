@@ -1,0 +1,69 @@
+.float-bnr {
+    position: relative;
+    z-index: 1000;
+}
+
+.float-bnrs {
+    position: fixed;
+    top: 200px;
+    left: 10rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80px;
+}
+
+.float-bnr-btn img {
+    width: 115px;
+
+    height: auto;
+    cursor: pointer;
+    transition: transform 0.3s ease-in-out;
+}
+
+.float-bnr-btn img:hover {
+    transform: scale(1.1);
+}
+
+.float-bnr-img {
+    position: absolute;
+    top: 2rem;
+    display: none;
+    width: 120px;
+    left: -3rem;
+    transition: transform 0.3s ease-in-out, opacity 0.3s ease-in-out;
+    opacity: 0;
+}
+
+.float-bnr-img.show {
+    display: block;
+    transform: scale(0.5);
+
+    opacity: 1;
+}
+
+.float-bnr-img.hide {
+    display: none;
+    opacity: 0;
+}
+
+.close-btn {
+    position: absolute;
+    top: -1rem;
+    right: -2rem;
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    width: 24px;
+    height: 24px;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.close-btn:hover {
+    background: rgba(0, 0, 0, 0.8);
+}
